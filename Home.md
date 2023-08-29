@@ -2,9 +2,9 @@
 
 ![](IMG_20230829_142015.jpg)
 
-![](Screenshot from 2023-08-29 13-53-40.png)
+![](pcb.png)
 
-![](Screenshot from 2023-08-29 13-56-07.png)
+![](cad.png)
 
 ## cresk_100 ##
 
