@@ -24,6 +24,8 @@ https://github.com/nguyendown/cresk_100-zmk-config/actions
 Custom ZMK widget:
 https://github.com/nguyendown/zmk/tree/display/bongo-cat-widget
 
-![](o.mp4)
+<video controls>
+  <source src="o.mp4" type="video/mp4">
+</video>
 
 ## cresk_choc_demo ##
