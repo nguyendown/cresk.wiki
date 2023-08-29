@@ -2,6 +2,8 @@
 
 ![](IMG_20230829_142015.jpg)
 
+![](schematic.png)
+
 ![](pcb.png)
 
 ![](cad.png)
